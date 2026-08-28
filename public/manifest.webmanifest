@@ -1,0 +1,17 @@
+{
+  "name": "AJFT दिव्यांग सहायता पोर्टल",
+  "short_name": "AJFT दिव्यांग",
+  "description": "दिव्यांगजनों के लिए सहायता और सेवाओं का डिजिटल पोर्टल।",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#F7FAFC",
+  "theme_color": "#087F8C",
+  "lang": "hi-IN",
+  "icons": [
+    {
+      "src": "/icon.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
